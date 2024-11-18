@@ -4,4 +4,4 @@ This is still a work in progress, but my goal is to basically make a todo app th
 
 For now, I am documenting everything in the README.md, please see that for full documentation.
 
-![image](https://github.com/user-attachments/assets/9c5f0701-3cfc-4a43-aab0-0fb6129e9db8)
+![NiceScreenshotOfNewVersion](https://github.com/user-attachments/assets/1c1dfc5d-ad81-4704-b7cd-93354c11460b)
